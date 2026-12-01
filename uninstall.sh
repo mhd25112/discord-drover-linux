@@ -12,7 +12,7 @@ if [ -z "$others" ]; then
 else
     flatpak override --user --unset-env=ZYPAK_LD_PRELOAD --unset-env=DROVER_LOG "$APP"
 fi
-rm -f "$DEST/libdrover.so" "$DEST/drover.log"
+rm -f "$DEST/libdrover.so" "$DEST/drover.log" "$DEST/drover.ini"
 rmdir "$DEST" 2>/dev/null || echo "Left $DEST in place (it still has other files, e.g. drover-packet.bin)."
 
 echo "Uninstalled. Restart Discord for it to take effect."
