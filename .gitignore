@@ -1,0 +1,4 @@
+build/
+*.so
+drover.log
+drover-packet.bin
