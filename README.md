@@ -4,6 +4,11 @@ A Linux port of the "Direct mode" of [discord-drover](https://github.com/hdrover
 no proxy, only the UDP tweak that gets Discord voice past networks that block it.
 Unofficial: not affiliated with Discord or with the discord-drover author.
 
+**When to use it.** This is drover's *Direct mode*, for places like the UAE where Discord
+itself works but voice chat is blocked. It gets voice calls connecting again without a
+proxy or VPN. drover's proxy mode, for places where Discord is blocked entirely, is not
+part of this port.
+
 Requirements: the Flathub Discord (`com.discordapp.Discord`), `gcc` (`sudo apt install gcc`).
 
 **What it does.** When Discord opens a new UDP socket and its first datagram is 74 bytes
